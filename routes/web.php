@@ -20,3 +20,4 @@ Route::middleware('auth')->group(function () {
 require __DIR__.'/auth.php';
 Route::get('/chitietsach/{id}', 'App\Http\Controllers\SachController@chitietsach');
 Route::get('/sach/theloai/{id}', 'App\Http\Controllers\ViduController@theloai');
+Route::get('/index','App\Http\Controllers\ViduController@sach');
